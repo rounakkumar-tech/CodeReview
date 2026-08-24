@@ -12,7 +12,15 @@ dist
 dist-ssr
 *.local
 
-helper.js 
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+helper.js
+**/config.js
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
